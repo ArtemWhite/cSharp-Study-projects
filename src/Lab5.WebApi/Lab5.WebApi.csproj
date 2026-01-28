@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lab5.Infrastructure\Lab5.Infrastructure.csproj" />
+    <ProjectReference Include="..\Lab5.Application\Lab5.Application.csproj" />
+    <ProjectReference Include="..\Lab5.Domain\Lab5.Domain.csproj" />
+    
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+    <PackageReference Include="Swashbuckle.AspNetCore" />
+
+  </ItemGroup>
+
+</Project>
